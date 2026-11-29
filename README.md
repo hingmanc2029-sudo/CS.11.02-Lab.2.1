@@ -2,31 +2,31 @@ public class Main {
 
     public static void main(String[] args) {
 
-        int sumOfTwo = add(3, 8);
-        System.out.println(sumOfTwo);
+        int sumOfTwointegers = add(3, 8);
+        System.out.println(sumOfTwointegers);
 
 
-        int sumOfFour = add(3, 8, 4, 9);
-        System.out.println(sumOfFour);
+        int sumOfFourintegers = add(3, 8, 4, 9);
+        System.out.println(sumOfFourintegers);
 
 
-        String morningMessage = morningGreeting("Toby Fox");
-        System.out.println(morningMessage);
+        String morningMessagehi = morningGreeting("Toby Fox");
+        System.out.println(morningMessagehi);
 
 
-        String afternoonMessage = afternoonGreeting("Mac Miller");
-        System.out.println(afternoonMessage);
+        String afternoonMessag = afternoonGreeting("Mac Miller");
+        System.out.println(afternoonMessag);
 
 
-        String tripledWord = triple("oohbaby");
-        System.out.println(tripledWord);
+        String triplewriteaWord = triple("oohbaby");
+        System.out.println(triplewriteaWord);
 
 
-        double halfEven = half(8);
-        System.out.println(halfEven);
+        double halvEven = half(8);
+        System.out.println(halvEven);
 
-        double halfOdd = half(17);
-        System.out.println(halfOdd);
+        double halfOddbodd = half(17);
+        System.out.println(halfOddbodd);
 
 
         int roundedPositiveUp = roundPositiveValueToNearestInteger(8.5);
